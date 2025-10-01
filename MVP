@@ -1,0 +1,10 @@
+!pip install leafmap
+import leafmap
+# Create a map centered at specific coordinates
+m = leafmap.Map(center=[56.130366, -106.346771], zoom=4) 
+m.add_basemap("OpenStreetMap")  # Add a basemap
+m
+# Add a GeoJSON layer
+geojson_url = "https://raw.githubusercontent.com/giswqs/leafmap/master/examples/data/countries.geojson"
+m.add_geojson(geojson_url, layer_name="CrownLand")
+m
